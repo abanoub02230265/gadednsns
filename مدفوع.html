@@ -1,0 +1,139 @@
+<!doctype html>
+
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>BOOM - تحديثات وصيانة</title>
+  <style>
+    /* font fallback: system Arabic + neat look */
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap');
+    :root{
+      --bg1: #0f172a; /* dark navy */
+      --bg2: #0b3b53; /* teal */
+      --accent: #ffb86b; /* warm */
+      --muted:#98a0b3;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;padding:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(255,184,107,0.06), transparent), linear-gradient(135deg,var(--bg1),var(--bg2));
+      color:#e6eef8;display:flex;align-items:center;justify-content:center;
+    }
+    .card{
+      width:100%;max-width:920px;height:86vh;border-radius:20px;padding:28px;display:flex;gap:24px;align-items:center;justify-content:space-between;
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));box-shadow:0 8px 40px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);-webkit-backdrop-filter: blur(6px);
+    }
+    .left{flex:1;display:flex;flex-direction:column;gap:16px;padding:8px}
+    .logo{
+      display:flex;align-items:center;gap:12px
+    }
+    .logo .dot{width:56px;height:56px;border-radius:14px;background:linear-gradient(45deg,var(--accent),#ff6b8a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#0b1020;font-size:20px}
+    h1{margin:0;font-size:28px;line-height:1.05}
+    p.lead{margin:0;color:var(--muted);font-size:15px}
+    .features{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+    .chip{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:999px;font-size:13px;color:#f5f7fb;border:1px solid rgba(255,255,255,0.03)}.cta{margin-top:12px;display:flex;gap:12px;align-items:center}
+.btn{padding:12px 18px;border-radius:12px;border:none;font-weight:600;cursor:pointer}
+.retry{background:transparent;color:var(--accent);border:1px solid rgba(255,184,107,0.18)}
+.join{background:linear-gradient(90deg,var(--accent),#ff6b8a);color:#07101c}
+
+.right{width:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.device{width:220px;height:420px;border-radius:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.15));box-shadow:inset 0 1px 0 rgba(255,255,255,0.02), 0 10px 40px rgba(3,8,20,0.6);display:flex;align-items:center;justify-content:center;position:relative}
+.screen{width:88%;height:82%;border-radius:16px;background:linear-gradient(180deg,#041728,#082438);display:flex;align-items:center;justify-content:center;flex-direction:column;padding:18px;}
+.emoji{font-size:52px;margin-bottom:6px}
+.status{font-size:16px;font-weight:600}
+.small{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+
+/* loader */
+.gear{width:64px;height:64px;border-radius:50%;position:relative;}
+.gear:before,.gear:after{content:'';position:absolute;inset:0;border-radius:50%;}
+.gear:before{box-shadow:inset 0 0 18px rgba(255,255,255,0.02);border:6px solid rgba(255,255,255,0.04)}
+.cog{position:absolute;inset:10% 10%;border-radius:50%;display:grid;place-items:center}
+.cog svg{width:44px;height:44px;animation:spin 4s linear infinite;opacity:0.95}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+
+.timeline{width:100%;height:8px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden}
+.timeline > i{display:block;height:100%;width:0%;background:linear-gradient(90deg,var(--accent),#ff6b8a);animation:progress 6s linear infinite}
+@keyframes progress{0%{width:6%}50%{width:86%}100%{width:6%}}
+
+footer{width:100%;text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+
+/* responsive */
+@media(max-width:880px){
+  .card{flex-direction:column;height:92vh;padding:18px}
+  .right{width:100%;order:-1}
+  .left{text-align:center}
+}
+
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <div class="left">
+      <div class="logo">
+        <div class="dot">BOOM</div>
+        <div>
+          <div style="font-size:13px;color:var(--muted);">تطبيق</div>
+          <div style="font-weight:700;font-size:18px">BOOM — تحديثات وصيانة</div>
+        </div>
+      </div><h1>احنا بنطوّر BOOM دلوقتي ✨<br><span style="color:var(--accent)">مفاجآت وتحسينات كبيرة جايّة</span></h1>
+  <p class="lead">التطبيق متوقف مؤقتًا عشان بنضيف مميزات جديدة، بنصلّح مشاكل، وبنحسّن الأداء عشان تجربتك تبقى أسرع وأنظف. شكراً لصبرك — المحطة دي هتكون قصيرة ومربحة!</p>
+
+  <div class="features">
+    <div class="chip">تصميم جديد كليًا</div>
+    <div class="chip">سرعة وسلاسة أفضل</div>
+    <div class="chip">مزايا VIP مُحسّنة</div>
+    <div class="chip">إصلاح أخطاء وتقليل الاستخدام</div>
+  </div>
+
+  <div class="cta">
+    <button class="btn join" onclick="openLink()">انضم لقناتنا للخبرات</button>
+    <button class="btn retry" onclick="retry()">أعد المحاولة</button>
+  </div>
+
+  <div style="margin-top:auto">
+    <div class="timeline" aria-hidden="true"><i></i></div>
+    <footer>للمساعدة أو الاستفسار: support@boom.app &nbsp; · &nbsp; تابعنا على تليجرام</footer>
+  </div>
+</div>
+
+<div class="right">
+  <div class="device" aria-hidden="true">
+    <div class="screen">
+      <div class="emoji">🔧</div>
+      <div class="status">قيد التحديث...</div>
+      <div class="small">نحن نعمل على إضافة مميزات خاصة ومفيدة — ترقب الأفضل ✨</div>
+      <div style="height:10px"></div>
+      <div class="gear" aria-hidden="true">
+        <div class="cog">
+          <!-- simple svg gear -->
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"></path>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09c.67 0 1.23-.43 1.51-1a1.65 1.65 0 0 0-.33-1.82L4.3 4.3a2 2 0 1 1 2.83-2.83l.06.06c.5.5 1.18.7 1.82.33h.01C9.77 1.92 10 1 11 1h2c1 0 1.23.92 1.79 1.27.64.37 1.32.18 1.82-.33l.06-.06A2 2 0 1 1 19.4 4.3l-.06.06c-.37.64-.18 1.32.33 1.82.35.35 1.27.57 1.27 1.79v2c0 1- .92 1.23-1.27 1.79-.37.64-.18 1.32.33 1.82z"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center;color:var(--muted);font-size:13px">نسخة مخصصة لشاشة أندرويد • آمنة وسهلة الدمج داخل WebView</div>
+</div>
+
+  </div>  <script>
+    function openLink(){
+      // placeholder: يمكن تعديل الرابط لقناة التليجرام أو صفحة الدعم
+      window.open('https://t.me/your_channel', '_blank');
+    }
+    function retry(){
+      // محاولة إعادة تحميل التطبيق
+      if (navigator.onLine){
+        location.reload();
+      } else {
+        alert('لا يوجد اتصال بالإنترنت. تأكد من الاتصال ثم جرب مرة أخرى.');
+      }
+    }
+  </script></body>
+</html>
